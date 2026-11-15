@@ -1,0 +1,4 @@
+2026-11-15,Bus Fare,5000.00,Transportation
+2026-11-15,Gym,8000.00,Health
+
+2026-11-15,I'll add Vehicles and Plants t,20000.00,Wants
